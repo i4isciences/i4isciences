@@ -4,11 +4,10 @@ import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 
 import D2PAnnouncementBar from "@/components/d2p/D2PAnnouncementBar";
-import WorldClocks from "@/components/top-strip/WorldClocks";
 import { isAppShellRoute } from "@/lib/app-shell-routes";
 
 /**
- * Top-of-page strip (announcement bar + world clocks). Sits in normal flow above
+ * Top-of-page strip (announcement bar). Sits in normal flow above
  * the fixed navbar and publishes its visible height as --d2p-bar-offset so the
  * navbar sits just below it and slides to the top as the strip scrolls away.
  */
@@ -43,9 +42,6 @@ export default function TopStrip() {
   return (
     <div ref={ref}>
       <D2PAnnouncementBar />
-      <div style={{ background: "#fff" }}>
-        <WorldClocks />
-      </div>
     </div>
   );
 }

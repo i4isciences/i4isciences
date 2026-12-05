@@ -3,7 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 
 import "./globals.css";
 import "./d2p-site-kit.css";
-import "./i4i-world-clocks.css";
+import "./i4i-time.css";
 import TopStrip from "@/components/top-strip/TopStrip";
 
 import Navbar from "@/components/navbar/Navbar";

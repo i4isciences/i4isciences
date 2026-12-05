@@ -1,0 +1,34 @@
+/* i4iSciences TIME widget (blocks T, I, M, E under Login / Book Demo). All styles are scoped to .i4i-time. */
+.i4i-time{--t-navy:#182D5A;--t-deep:#0F1F40;--t-gold:#F4A725;--t-ink:#fff;
+  position:absolute;right:22px;top:calc(100% + 8px);z-index:50;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.i4i-time__blocks{display:flex;gap:5px}
+.i4i-time__b{all:unset;box-sizing:border-box;cursor:pointer;width:30px;height:30px;border-radius:8px;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;letter-spacing:.02em;
+  color:var(--t-gold);background:linear-gradient(160deg,var(--t-navy),var(--t-deep));
+  border:1px solid rgba(244,167,37,.55);box-shadow:0 2px 8px rgba(0,0,0,.35);
+  transition:transform .15s ease,background .15s ease,color .15s ease}
+.i4i-time__b:hover,.i4i-time__b:focus-visible,.i4i-time__b[aria-expanded="true"]{transform:translateY(-2px);background:var(--t-gold);color:var(--t-deep)}
+.i4i-time__b:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.i4i-time__tip{position:absolute;right:0;top:calc(100% + 6px);white-space:nowrap;pointer-events:none;
+  background:var(--t-deep);color:var(--t-ink);border:1px solid rgba(244,167,37,.6);border-radius:8px;
+  padding:6px 10px;font-size:12.5px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.i4i-time__tip b{color:var(--t-gold)}
+.i4i-time__tip[hidden],.i4i-time__tray[hidden]{display:none}
+.i4i-time__tray{position:absolute;right:0;top:calc(100% + 8px);display:grid;grid-template-columns:repeat(4,96px);gap:8px;
+  padding:10px;border-radius:14px;background:rgba(11,26,56,.97);border:1px solid rgba(244,167,37,.55);box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.i4i-time__card{text-align:center;color:var(--t-ink);padding:6px 2px}
+.i4i-time__card svg{width:58px;height:58px;display:block;margin:0 auto 4px}
+.i4i-time__city{font-size:11px;font-weight:700;color:var(--t-gold);letter-spacing:.02em}
+.i4i-time__clock{font-size:15px;font-weight:700;margin-top:1px;font-variant-numeric:tabular-nums}
+.i4i-time__sub{font-size:10.5px;opacity:.7;margin-top:1px}
+@media (max-width:760px){
+  .i4i-time{right:12px;top:calc(100% + 6px)}
+  /* The site header is currently wider than a phone screen, so measure from the visible screen edge. */
+  .i4i-time{right:max(12px,calc(100% - 100vw + 12px))}
+  .i4i-time__tray{grid-template-columns:repeat(2,minmax(110px,1fr));right:0;max-width:calc(100vw - 24px)}
+}
+@media (prefers-reduced-motion:reduce){.i4i-time__b{transition:none}}
+/* Desktop: line the blocks up with the right edge of Book Demo (same width limit and padding as the header row). */
+@media (min-width:761px){
+  .i4i-time{right:calc(max(0px,(100% - 1400px) / 2) + clamp(20px,4vw,56px))}
+}

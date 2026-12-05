@@ -8,8 +8,9 @@ import { ChevronDown, Globe } from "lucide-react";
 
 import { isAppShellRoute } from "@/lib/app-shell-routes";
 import { d2pLink } from "@/lib/d2p";
+import TimeWidget from "@/components/navbar/TimeWidget";
 
-export default function Navbar() {
+export default function Navbar({ pageCopy = false }: { pageCopy?: boolean }) {
   const [modelsOpen, setModelsOpen] = useState(false);
   const [countriesOpen, setCountriesOpen] = useState(false);
   const [scrolledPastHero, setScrolledPastHero] = useState(false);
@@ -648,6 +649,10 @@ export default function Navbar() {
 </Link>
         </div>
       </div>
+
+      {/* TIME widget: keep as the last child of the header. The homepage draws a second
+          header on top of the layout's one, so only that top copy carries the widget there. */}
+      {(pageCopy || !isHomepage) && <TimeWidget />}
     </header>
   );
 }

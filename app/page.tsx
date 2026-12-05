@@ -138,7 +138,7 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <main className="overflow-hidden">
-        <Navbar />
+        <Navbar pageCopy />
         <Hero />
         <Ecosystems />
         <D2PBanner />
