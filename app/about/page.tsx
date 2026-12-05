@@ -363,15 +363,6 @@ const TEAM = [
   },
 
   {
-    name: "Victoria Gens",
-    role: "Office Administrator",
-    line: "Keeps people, processes, and daily operations running with care, precision, and calm.",
-    initials: "VG",
-    hue: "#E6F7F1",
-    textColor: "#065F46",
-  },
-
-  {
     name: "Savvy Vaishnav",
     role: "Senior Manager & Mathematics Teacher",
     line: "Passionate about making mathematics engaging, practical, and accessible for every learner.",

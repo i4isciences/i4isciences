@@ -84,15 +84,6 @@ const personLd = {
     },
     {
       "@type": "Person",
-      "@id": "https://www.i4isciences.com/#victoria-gens",
-      name: "Victoria Gens",
-      jobTitle: "Office Administrator",
-      worksFor: { "@id": orgId },
-      description:
-        "Coordinates administrative systems and day-to-day operations that keep the organization running smoothly.",
-    },
-    {
-      "@type": "Person",
       "@id": "https://www.i4isciences.com/#savvy-vaishnav",
       name: "Savvy Vaishnav",
       jobTitle: "Senior Manager & Mathematics Teacher",
