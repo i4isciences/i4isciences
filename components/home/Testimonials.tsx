@@ -156,7 +156,7 @@ export default function TestimonialsSection() {
   const current = testimonials[currentIndex];
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#FFFFFF] to-[#F7FAFF] py-20 md:py-24">
+    <section className="m-sec m-stories relative overflow-hidden bg-gradient-to-b from-[#FFFFFF] to-[#F7FAFF] py-20 md:py-24">
       {/* MINIMAL BACKGROUND DECORATIONS (Doodles reduced and styled) */}
       <BackgroundDoodles />
 
@@ -166,7 +166,7 @@ export default function TestimonialsSection() {
 
       <div className="relative z-10 mx-auto max-w-[1200px] px-6">
         {/* COMPACT HEADER */}
-        <div className="mx-auto mb-16 max-w-[750px] text-center">
+        <div className="m-head mx-auto mb-16 max-w-[750px] text-center">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#DDE8FF] bg-white/70 px-5 py-2 backdrop-blur-xl">
             <Sparkles size={16} className="text-[#F5A623]" />
             <span className="text-sm font-bold tracking-wide text-[#0A2E8A]">
@@ -202,7 +202,7 @@ export default function TestimonialsSection() {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 1.05, y: -15 }}
               transition={{ duration: 0.5, ease: [0.23, 1, 0.32, 1] }}
-              className="relative group overflow-visible rounded-[32px] border border-white/90 bg-white/80 p-8 shadow-[0_20px_60px_rgba(10,46,138,0.08)] backdrop-blur-xl md:p-12"
+              className="m-card relative group overflow-visible rounded-[32px] border border-white/90 bg-white/80 p-8 shadow-[0_20px_60px_rgba(10,46,138,0.08)] backdrop-blur-xl md:p-12"
             >
               {/* Playful elements around the card */}
               <PlayfulCardDecorations />
@@ -283,7 +283,7 @@ export default function TestimonialsSection() {
         </div>
 
         {/* INFINITE MARQUEE ROW (Reduced whitespace and refined) */}
-        <div className="relative mt-20 overflow-hidden py-6 border-y border-gray-100 bg-white/40 backdrop-blur-sm rounded-xl">
+        <div className="m-gap relative mt-20 overflow-hidden py-6 border-y border-gray-100 bg-white/40 backdrop-blur-sm rounded-xl">
           <div className="absolute left-0 top-0 bottom-0 z-10 w-24 bg-gradient-to-r from-[#F7FAFF] to-transparent" />
           <div className="absolute right-0 top-0 bottom-0 z-10 w-24 bg-gradient-to-l from-[#F7FAFF] to-transparent" />
 
@@ -311,7 +311,7 @@ export default function TestimonialsSection() {
         </div>
 
         {/* COMPACT MINIMAL CTA BANNER (Playful gradient and borders) */}
-        <div className="relative mt-20 overflow-hidden rounded-[32px] bg-gradient-to-br from-[#0A2E8A] via-[#123FAE] to-[#123FAE] p-1 px-8 py-12 text-center md:px-16 shadow-lg">
+        <div className="m-gap relative mt-20 overflow-hidden rounded-[32px] bg-gradient-to-br from-[#0A2E8A] via-[#123FAE] to-[#123FAE] p-1 px-8 py-12 text-center md:px-16 shadow-lg">
           {/* Subtle glowing outline effect */}
           <div className="absolute inset-0 rounded-[32px] border-4 border-white/5 opacity-50" />
 

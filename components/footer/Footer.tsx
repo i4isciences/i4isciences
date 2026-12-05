@@ -28,7 +28,7 @@ export default function Footer() {
         </svg>
       </div>
 
-      <div className="relative z-10 mx-auto max-w-[1400px] px-6 pt-20 pb-12 md:px-12">
+      <div className="m-foot relative z-10 mx-auto max-w-[1400px] px-6 pt-20 pb-12 md:px-12">
         
         {/* MAIN ASYMMETRICAL EDITORIAL GRID */}
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-8 pb-16 border-b border-slate-800">
@@ -62,11 +62,11 @@ export default function Footer() {
               <p className="font-serif text-sm leading-relaxed text-slate-400 max-w-lg -mt-4">
                 Doc2Postdoc℠ and eyewee℠ are service marks of I4I Sciences LLC.
               </p>
-              <h3 className="text-2xl md:text-3xl font-normal leading-tight text-slate-100 font-serif max-w-md">
+              <h3 className="m-hide text-2xl md:text-3xl font-normal leading-tight text-slate-100 font-serif max-w-md">
                 Where global learning meets <span className="underline decoration-amber-400 decoration-2 underline-offset-4 font-sans font-semibold">human mentorship</span>.
               </h3>
               
-              <p className="text-base leading-relaxed text-slate-400 max-w-lg">
+              <p className="m-hide text-base leading-relaxed text-slate-400 max-w-lg">
                 We design comprehensive learning networks for children, immigrant families, 
                 and educators worldwide. Our focus isn&apos;t on maximizing automation—it&apos;s on 
                 deepening human capability, cultural transition, and authentic academic success.
@@ -74,7 +74,7 @@ export default function Footer() {
             </div>
 
             {/* Wholesome badges instead of abstract AI chips */}
-            <div className="flex flex-wrap gap-2.5 pt-4">
+            <div className="m-hide flex flex-wrap gap-2.5 pt-4">
               <div className="inline-flex items-center gap-2 bg-slate-800/60 border border-slate-700/50 rounded-lg px-3.5 py-2 text-xs font-medium text-slate-300">
                 <Languages size={14} className="text-amber-400" />
                 <span>Multilingual Support</span>
@@ -199,7 +199,7 @@ export default function Footer() {
           </div>
 
           {/* SOCIAL HANDLES (Clean typography instead of box shapes) */}
-          <div className="flex items-center gap-6">
+          <div className="m-social flex items-center gap-6">
             {[
               { name: "𝕏", url: "https://x.com/I4iSciences" },
               { name: "LinkedIn", url: "https://www.linkedin.com/company/i4isciences" },

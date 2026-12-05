@@ -219,6 +219,7 @@ export default function Hero() {
   const [showVideo, setShowVideo] = useState(false);
   return (
     <section
+      className="m-hero"
       style={{
         position: "relative",
         width: "100%",
@@ -269,6 +270,7 @@ export default function Hero() {
 
       {/* ── CENTRE CONTENT ── */}
       <div
+        className="m-hero-copy"
         style={{
           position: "relative",
           zIndex: 10,

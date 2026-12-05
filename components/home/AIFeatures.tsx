@@ -556,7 +556,7 @@ function FeatureCard({ feature, index }: { feature: Feature; index: number }) {
       <div className="grid grid-cols-1 md:grid-cols-12 items-stretch">
         {/* Visual Panel */}
         <div 
-          className="p-6 md:p-8 flex items-center justify-center overflow-hidden"
+          className="m-hide p-6 md:p-8 flex items-center justify-center overflow-hidden"
           style={{
             order: isLeft ? 2 : 1,
             gridColumn: "span 5 / span 5",
@@ -646,7 +646,7 @@ export default function AIFeatures() {
   const hiddenFeatures = FEATURES.slice(2);
 
   return (
-    <section className="py-16 md:py-24" style={{
+    <section className="m-sec m-ai py-16 md:py-24" style={{
       position: "relative",
       width: "100%",
       overflow: "hidden",
@@ -657,7 +657,7 @@ export default function AIFeatures() {
       <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px", position: "relative", zIndex: 10 }}>
         
         {/* COMPACT CLEAN HEADER WITH TYPEWRITER */}
-        <div ref={titleRef} style={{ textAlign: "center", marginBottom: "48px" }}>
+        <div ref={titleRef} className="m-head" style={{ textAlign: "center", marginBottom: "48px" }}>
           <div style={{
             display: "inline-flex",
             alignItems: "center",
@@ -724,7 +724,7 @@ export default function AIFeatures() {
               </div>
             </div>
 
-            <div className="md:col-span-5 flex items-center justify-center" style={{ height: "200px", position: "relative" }}>
+            <div className="m-hide md:col-span-5 flex items-center justify-center" style={{ height: "200px", position: "relative" }}>
               <VirtualTutorVisual />
             </div>
           </div>
@@ -756,7 +756,7 @@ export default function AIFeatures() {
         </div>
 
         {/* IN-PAGE DISCOVERY TOGGLE ACTION */}
-        <div style={{ textAlign: "center", marginTop: "32px", marginBottom: "48px" }}>
+        <div className="m-toggle" style={{ textAlign: "center", marginTop: "32px", marginBottom: "48px" }}>
           <button
             onClick={() => setShowAll(!showAll)}
             style={{

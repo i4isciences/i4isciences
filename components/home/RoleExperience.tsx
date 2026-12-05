@@ -267,7 +267,7 @@ export default function RoleBasedExperience() {
   return (
     <section
       ref={containerRef}
-      className="relative w-full overflow-hidden py-24 md:py-32 lg:py-40"
+      className="m-sec relative w-full overflow-hidden py-24 md:py-32 lg:py-40"
       style={{
         background: 'linear-gradient(180deg, #f7faff 0%, #edf4ff 50%, #f7faff 100%)'
       }}
@@ -297,7 +297,7 @@ export default function RoleBasedExperience() {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="text-center mb-20 md:mb-28"
+          className="m-head text-center mb-20 md:mb-28"
         >
           <motion.div
             initial={{ scale: 0.9, opacity: 0 }}
@@ -331,7 +331,7 @@ export default function RoleBasedExperience() {
             initial={{ opacity: 0, x: -50 }}
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="lg:col-span-5 space-y-4"
+            className="m-roles lg:col-span-5 space-y-4"
           >
             {Object.values(rolesData).map((role, index) => {
               const isActive = activeRole === role.id;
@@ -478,7 +478,7 @@ export default function RoleBasedExperience() {
               >
                 {/* Dashboard Container */}
                 <div
-                  className="relative p-8 md:p-10 rounded-3xl shadow-2xl overflow-hidden"
+                  className="m-card relative p-8 md:p-10 rounded-3xl shadow-2xl overflow-hidden"
                   style={{
                     background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.7) 100%)',
                     backdropFilter: 'blur(20px)',
@@ -541,7 +541,7 @@ export default function RoleBasedExperience() {
                     initial={{ opacity: 0, scale: 0.9 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ delay: 0.3 }}
-                    className="relative h-48 p-6 rounded-2xl bg-white shadow-lg mb-8 overflow-hidden"
+                    className="m-hide relative h-48 p-6 rounded-2xl bg-white shadow-lg mb-8 overflow-hidden"
                   >
                     <div className="flex items-end justify-between h-full gap-3 overflow-hidden">
 
@@ -573,7 +573,7 @@ export default function RoleBasedExperience() {
                   </motion.div>
 
                   {/* Features List */}
-                  <div className="relative grid md:grid-cols-2 gap-4 mb-8">
+                  <div className="m-features relative grid md:grid-cols-2 gap-4 mb-8">
                     {currentRole.features.map((feature, index) => {
                       const FeatureIcon = feature.icon;
                       return (
@@ -646,7 +646,7 @@ export default function RoleBasedExperience() {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 1 }}
-          className="mt-24 text-center"
+          className="m-hide mt-24 text-center"
         >
           <p className="text-[#10204e]/40 mb-8 text-lg">
             Trusted by leading educational institutions worldwide

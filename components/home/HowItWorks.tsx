@@ -38,7 +38,7 @@ export default function JourneyTimeline() {
   const accentColor = role === "student" ? "#0A2E8A" : "#F5A623";
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#F7FAFF] to-[#EDF4FF] py-24">
+    <section className="m-sec relative overflow-hidden bg-gradient-to-b from-[#F7FAFF] to-[#EDF4FF] py-24">
       {/* Background Blurs */}
       <div className="absolute left-[-200px] top-[120px] h-[500px] w-[500px] rounded-full bg-[#BFE3FF]/30 blur-3xl" />
       <div className="absolute right-[-150px] bottom-[50px] h-[450px] w-[450px] rounded-full bg-[#F5A623]/5 blur-3xl" />
@@ -168,7 +168,7 @@ export default function JourneyTimeline() {
         </div>
 
         {/* --- Responsive Fallback Mobile Grid (sm/md screens) --- */}
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:hidden text-left">
+        <div className="m-swipe m-steps mt-8 grid gap-4 sm:grid-cols-2 lg:hidden text-left">
           <AnimatePresence mode="wait">
             {currentJourney.map((step, index) => {
               const Icon = step.icon;
@@ -197,7 +197,7 @@ export default function JourneyTimeline() {
         </div>
 
         {/* Simplistic CTA */}
-        <motion.div layout className="mt-20 rounded-3xl border border-white/80 bg-white/40 p-12 shadow-sm backdrop-blur-sm">
+        <motion.div layout className="m-box mt-20 rounded-3xl border border-white/80 bg-white/40 p-12 shadow-sm backdrop-blur-sm">
           <h3 className="mx-auto max-w-2xl text-2xl font-bold text-[#10204E] sm:text-3xl">
             Empowering Next-Gen Ecosystem Infrastructure
           </h3>

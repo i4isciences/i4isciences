@@ -663,6 +663,7 @@ export default function Ecosystems() {
   return (
     <section
       id="ecosystem"
+      className="m-sec m-eco"
       ref={sectionRef}
       style={{
         background: "#f0f5ff",
@@ -739,7 +740,7 @@ export default function Ecosystems() {
       <div style={{ maxWidth: "1380px", margin: "0 auto", position: "relative", zIndex: 1 }}>
 
         {/* ══ HEADER ══ */}
-        <div ref={headerRef} style={{ textAlign: "center", marginBottom: "clamp(52px, 7vw, 80px)" }}>
+        <div ref={headerRef} className="m-head" style={{ textAlign: "center", marginBottom: "clamp(52px, 7vw, 80px)" }}>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -790,7 +791,7 @@ export default function Ecosystems() {
         </div>
 
         {/* ══ CARD GRID ══ */}
-        <div className="eco-grid">
+        <div className="eco-grid m-swipe">
           {row1.map((card, i) => (
             <div key={card.id} className={`eco-cell-${i + 1}`} style={{ display: "flex", flexDirection: "column", height: "100%" }}>
               <motion.div
@@ -844,8 +845,11 @@ export default function Ecosystems() {
           </div>
         </div>
 
+        <p className="m-hint" aria-hidden="true">Swipe to see all six →</p>
+
         {/* ══ CTA STRIP ══ */}
         <motion.div
+          className="m-cta-strip"
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}

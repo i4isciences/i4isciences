@@ -103,7 +103,7 @@ export default function EnterprisePartnershipSection() {
 
   return (
     <section 
-      className="relative overflow-hidden bg-gradient-to-b from-[#F7FAFF] to-[#FFFFFF] py-20 md:py-28"
+      className="m-sec relative overflow-hidden bg-gradient-to-b from-[#F7FAFF] to-[#FFFFFF] py-20 md:py-28"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
@@ -123,7 +123,7 @@ export default function EnterprisePartnershipSection() {
       <div className="relative z-20 mx-auto max-w-[1400px] px-6 lg:px-16">
         
         {/* SECTION HEADER */}
-        <div className="mx-auto mb-16 max-w-[800px] text-center">
+        <div className="m-head mx-auto mb-16 max-w-[800px] text-center">
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -158,7 +158,7 @@ export default function EnterprisePartnershipSection() {
         <div className="grid gap-8 lg:grid-cols-12 lg:items-stretch">
           
           {/* LEFT COLUMN: INTERACTIVE TABS MENU (5 cols) */}
-          <div className="flex flex-col justify-center gap-3 lg:col-span-5">
+          <div className="m-swipe m-tabs flex flex-col justify-center gap-3 lg:col-span-5">
             {partnershipTargets.map((target, idx) => {
               const TargetIcon = target.icon;
               const isSelected = activeTab === idx;
@@ -223,7 +223,7 @@ export default function EnterprisePartnershipSection() {
                 exit={{ opacity: 0, x: -20 }}
                 transition={{ duration: 0.35, ease: "easeOut" }}
                 className="
-                  relative flex flex-col justify-between w-full rounded-[32px] 
+                  m-card relative flex flex-col justify-between w-full rounded-[32px] 
                   border border-white bg-white/80 p-8 md:p-12 
                   shadow-[0_20px_50px_rgba(10,46,138,0.04)] backdrop-blur-xl overflow-hidden
                 "
@@ -266,7 +266,7 @@ export default function EnterprisePartnershipSection() {
                 </div>
 
                 {/* BOTTOM CTA ACTIONS SEGMENT */}
-                <div className="mt-12 pt-6 border-t border-gray-50 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
+                <div className="m-gap mt-12 pt-6 border-t border-gray-50 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
                   <div className="text-left">
                     <p className="text-xs font-bold uppercase tracking-wider text-[#6073A2]">Ready to integrate?</p>
                     <p className="text-sm font-semibold text-[#10204E]">Deploy deployment in as fast as 14 business days.</p>

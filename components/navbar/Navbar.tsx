@@ -9,6 +9,7 @@ import { ChevronDown, Globe } from "lucide-react";
 import { isAppShellRoute } from "@/lib/app-shell-routes";
 import { d2pLink } from "@/lib/d2p";
 import TimeWidget from "@/components/navbar/TimeWidget";
+import MobileMenu from "@/components/navbar/MobileMenu";
 
 export default function Navbar({ pageCopy = false }: { pageCopy?: boolean }) {
   const [modelsOpen, setModelsOpen] = useState(false);
@@ -127,6 +128,7 @@ export default function Navbar({ pageCopy = false }: { pageCopy?: boolean }) {
 
   return (
     <header
+      className="i4i-header"
       style={{
         position: "fixed",
         top: "var(--d2p-bar-offset, 0px)",
@@ -142,6 +144,7 @@ export default function Navbar({ pageCopy = false }: { pageCopy?: boolean }) {
       }}
     >
       <div
+        className="i4i-row"
         style={{
           maxWidth: 1400,
           margin: "0 auto",
@@ -207,6 +210,7 @@ export default function Navbar({ pageCopy = false }: { pageCopy?: boolean }) {
 
         {/* ── CENTER NAV ── */}
         <nav
+          className="i4i-nav"
           style={{
             display: "flex",
             alignItems: "center",
@@ -476,7 +480,7 @@ export default function Navbar({ pageCopy = false }: { pageCopy?: boolean }) {
         </nav>
 
         {/* ── RIGHT SIDE ── */}
-        <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+        <div className="i4i-actions" style={{ display: "flex", alignItems: "center", gap: 10 }}>
           {/* Region selector */}
           <div
             style={{ position: "relative" }}
@@ -649,6 +653,9 @@ export default function Navbar({ pageCopy = false }: { pageCopy?: boolean }) {
 </Link>
         </div>
       </div>
+
+      {/* Phones and tablets: the links above do not fit, so they move into this menu */}
+      <MobileMenu key={pathname} color={textColor} models={models} countries={countries} />
 
       {/* TIME widget: keep as the last child of the header. The homepage draws a second
           header on top of the layout's one, so only that top copy carries the widget there. */}

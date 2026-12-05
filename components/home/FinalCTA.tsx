@@ -26,7 +26,7 @@ export default function FinalCTASection() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-[#FFFFFF] py-24 md:py-36">
+    <section className="m-sec m-final relative overflow-hidden bg-[#FFFFFF] py-24 md:py-36">
       
       {/* BACKGROUND GRAPHICS & AMBIENT GLOWS */}
       <div className="absolute top-1/2 left-1/2 h-[600px] w-[800px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-tr from-[#BFE3FF]/20 to-[#F5A623]/5 blur-[140px] pointer-events-none" />
@@ -54,7 +54,7 @@ export default function FinalCTASection() {
         </motion.div>
 
         {/* HEADING WITH ANIMATED PENCIL DOODLE LAYOUT */}
-        <div className="relative mx-auto mb-14 max-w-[1050px]">
+        <div className="m-head relative mx-auto mb-14 max-w-[1050px]">
           <h2 className="relative z-10 text-4xl font-[900] tracking-[-0.04em] text-[#10204E] sm:text-6xl md:text-4xl lg:text-7xl leading-[1.05]">
             Transform Education <br />
             Globally With{" "}
@@ -89,7 +89,7 @@ export default function FinalCTASection() {
           whileInView={{ opacity: 1 }}
           transition={{ delay: 0.4 }}
           viewport={{ once: true }}
-          className="mx-auto mb-16 max-w-[680px] text-lg md:text-xl font-medium leading-8 text-[#4B5E92]"
+          className="m-lead mx-auto mb-16 max-w-[680px] text-lg md:text-xl font-medium leading-8 text-[#4B5E92]"
         >
           Join thousands of institutions, developers, and global frameworks deploying hyper-personalized, ultra-scalable educational infrastructure.
         </motion.p>
@@ -151,7 +151,7 @@ export default function FinalCTASection() {
           whileInView={{ opacity: 1 }}
           transition={{ delay: 0.7, duration: 0.6 }}
           viewport={{ once: true }}
-          className="mx-auto mt-24 grid max-w-[800px] grid-cols-2 gap-8 border-t border-gray-100 pt-10 md:grid-cols-3"
+          className="m-metrics mx-auto mt-24 grid max-w-[800px] grid-cols-2 gap-8 border-t border-gray-100 pt-10 md:grid-cols-3"
         >
           <div>
             <p className="text-3xl font-[900] text-[#10204E] md:text-4xl">99.8%</p>

@@ -66,7 +66,7 @@ export default function PlatformOverview() {
   return (
     <section
       ref={containerRef}
-      className="relative w-full overflow-hidden bg-[#000000] py-24 md:py-24 lg:py-24"
+      className="m-sec relative w-full overflow-hidden bg-[#000000] py-24 md:py-24 lg:py-24"
     >
       {/* Subtle gradient overlay */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#10204e] via-[#000000] to-[#10204e]" />
@@ -78,7 +78,7 @@ export default function PlatformOverview() {
   initial={{ opacity: 0, y: 30 }}
   animate={isInView ? { opacity: 1, y: 0 } : {}}
   transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-  className="relative text-center py-24 mb-20"
+  className="m-head relative text-center py-24 mb-20"
 >
           <h2 className="text-5xl md:text-6xl lg:text-7xl font-semibold text-white mb-6 tracking-tight">
             One platform.
@@ -116,7 +116,7 @@ export default function PlatformOverview() {
           y: -4
         }}
         onMouseEnter={() => setActiveFeature(index)}
-        className={`absolute ${positions[index]} cursor-pointer z-20`}
+        className={`m-hide absolute ${positions[index]} cursor-pointer z-20`}
       >
         <div className="relative group">
 
@@ -146,7 +146,7 @@ export default function PlatformOverview() {
         </motion.div>
       
         {/* Features Grid - Clean Cards */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+        <div className="m-swipe grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
           {platformFeatures.map((feature, index) => (
             <motion.div
               key={index}
@@ -205,6 +205,8 @@ export default function PlatformOverview() {
             </motion.div>
           ))}
         </div>
+
+        <p className="m-hint m-hint-dark" aria-hidden="true">Swipe for more →</p>
 
         {/* Bottom CTA - Clean and Simple */}
         <motion.div

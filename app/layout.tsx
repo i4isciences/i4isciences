@@ -4,6 +4,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import "./d2p-site-kit.css";
 import "./i4i-time.css";
+import "./mobile.css";
 import TopStrip from "@/components/top-strip/TopStrip";
 
 import Navbar from "@/components/navbar/Navbar";
