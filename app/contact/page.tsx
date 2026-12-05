@@ -315,7 +315,7 @@ export default function ContactPage() {
                 </div>
                 <div className="stub-row-group">
                   <span className="stub-row-label"><WhatsAppIcon /> WhatsApp</span>
-                  <a href="https://wa.me/919414452952" target="_blank" rel="noopener noreferrer" className="stub-row"><span>+91 94144 52952</span><em>Chat now</em></a>
+                  <a href="https://wa.me/18167939105" target="_blank" rel="noopener noreferrer" className="stub-row"><span>+1-816-793-9105</span><em>Chat now</em></a>
                 </div>
               </div>
 
